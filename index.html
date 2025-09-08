@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Comentarios - Ecommerce</title>
+  <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+<div class="comentarios">
+  <h2>Deja tu comentario</h2>
+  <form id="formComentario">
+    <input type="text" id="nombreUsuario" placeholder="Tu nombre" required>
+    <div class="calificacion">
+      <label>Tu calificación:</label>
+      <select id="estrellas" required>
+        <option value="5">⭐⭐⭐⭐⭐</option>
+        <option value="4">⭐⭐⭐⭐</option>
+        <option value="3">⭐⭐⭐</option>
+        <option value="2">⭐⭐</option>
+        <option value="1">⭐</option>
+      </select>
+    </div>
+    <textarea id="textoComentario" placeholder="Escribe tu opinión aquí..." required></textarea>
+    <button type="submit">Publicar</button>
+  </form>
+
+  <h3>Comentarios</h3>
+  <div id="listaComentarios">
+    <!-- Ejemplo de comentario -->
+    <div class="comentario">
+      <img src="perfil.png" alt="Perfil" class="avatar">
+      <div class="contenido">
+        <strong>Lucero</strong>
+        <div class="estrellas">⭐⭐⭐⭐⭐</div>
+        <p>Excelente producto, llegó rápido y en buen estado.</p>
+        <small>01/09/2025 14:35</small>
+      </div>
+    </div>
+  </div>
+</div>
+
+</body>
+</html>
